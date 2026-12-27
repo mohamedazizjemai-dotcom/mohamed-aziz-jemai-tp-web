@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma liste de tâches</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Ma liste de tâches</h1>
+  </header>
+  <main>
+    <form id="formulaire">
+      <label for="tache">Nouvelle tâche</label>
+      <input type="text" id="tache">
+      <button type="submit">Ajouter</button>
+    </form>
+    <p id="erreur" class="erreur" aria-live="polite"></p>
+    <ul id="liste"></ul>
+    <p id="restantes"></p>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

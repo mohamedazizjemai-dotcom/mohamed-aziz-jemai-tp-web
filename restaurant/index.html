@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dar El Benna - Cuisine tunisienne</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Dar El Benna</h1>
+    <button type="button" id="burger" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu">
+      <a href="#accueil">Accueil</a>
+      <a href="#carte">Carte</a>
+      <a href="#apropos">À propos</a>
+      <a href="#reservation">Réservation</a>
+    </nav>
+  </header>
+  <main>
+    <section id="accueil">
+      <h2>Marhbe bikom</h2>
+      <p>La vraie cuisine tunisienne, faite maison.</p>
+    </section>
+    <section id="carte">
+      <h2>Notre carte</h2>
+      <div class="plats">
+        <article><img src="images/couscous.jpg" alt="Couscous à l'agneau"><h3>Couscous à l'agneau</h3><p>22 DT</p></article>
+        <article><img src="images/brik.jpg" alt="Brik à l'œuf"><h3>Brik à l'œuf</h3><p>5 DT</p></article>
+        <article><img src="images/lablabi.jpg" alt="Lablabi"><h3>Lablabi</h3><p>7 DT</p></article>
+        <article><img src="images/ojja.jpg" alt="Ojja merguez"><h3>Ojja merguez</h3><p>12 DT</p></article>
+        <article><img src="images/mechouia.jpg" alt="Salade méchouia"><h3>Salade méchouia</h3><p>8 DT</p></article>
+        <article><img src="images/makroudh.jpg" alt="Makroudh"><h3>Makroudh</h3><p>6 DT</p></article>
+      </div>
+    </section>
+    <section id="apropos">
+      <h2>À propos</h2>
+      <p>Un restaurant familial qui cuisine chaque jour des produits frais.</p>
+    </section>
+    <section id="reservation">
+      <h2>Réservation</h2>
+      <form id="formulaire" novalidate>
+        <label for="nom">Nom</label>
+        <input id="nom" type="text">
+        <label for="date">Date</label>
+        <input id="date" type="date">
+        <label for="personnes">Nombre de personnes</label>
+        <input id="personnes" type="number" min="1" max="20">
+        <button type="submit">Réserver</button>
+        <p id="retour" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>Ouvert tous les jours de 12h à 23h</p>
+    <p>Tunis, téléphone : 00 000 000</p>
+    <p><a href="../index.html">Retour aux projets</a></p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

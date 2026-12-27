@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Mohamed Aziz Jemai</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="images/photo.jpg" alt="Photo de Mohamed Aziz Jemai">
+      <h1>Mohamed Aziz Jemai</h1>
+      <p>Téléphone : 53 101 431</p>
+      <p><a href="mailto:Mohamedaziz.jemai@esen.tn">Mohamedaziz.jemai@esen.tn</a></p>
+      <nav>
+        <a href="#formation">Formation</a>
+        <a href="#stage">Stage</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button type="button" id="theme">Mode sombre</button>
+    </header>
+
+    <main>
+      <section id="formation">
+        <h2>Formation</h2>
+        <p>2ème année E-business à l'ESEN</p>
+        <p>Licence en informatique de gestion (en cours)</p>
+      </section>
+      <section id="stage">
+        <h2>Stage</h2>
+        <p>Stage</p>
+      </section>
+      <section id="competences">
+        <h2>Compétences</h2>
+        <ul>
+          <li>SQL</li>
+          <li>HTML</li>
+          <li>Java</li>
+        </ul>
+      </section>
+      <section id="projets">
+        <h2>Projets</h2>
+        <p><a href="../index.html">Voir mes projets web</a></p>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form id="formulaire" novalidate>
+          <label for="nom">Nom</label>
+          <input id="nom" type="text">
+          <label for="email">E-mail</label>
+          <input id="email" type="email">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4"></textarea>
+          <button type="submit">Envoyer</button>
+          <p id="retour" role="status"></p>
+        </form>
+      </section>
+      <button type="button" id="haut">Retour en haut</button>
+    </main>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
